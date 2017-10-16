@@ -23,6 +23,8 @@
 
 有的包在安装的过程中需要编译，可以通过其他方式安装，此部分后续补充
 
+参考：[安装第三方模块-廖雪峰的官方网站](https://www.liaoxuefeng.com/wiki/0014316089557264a6b348958f449949df42a6d3a2e542c000/00143186362353505516c5d4e38456fb225c18cc5b54ffb000)
+
 ## IDE
 考虑到机房环境及其他因素，本课程推荐的IDE为jetbrain公司的 Pycharm，Pycharm 有两个版本，付费的 Professional 版和免费的 Community 版，对于本课程来说，Community 版可以满足本课程的大部分需求，但是Jetbrain公司给学生提供了免费的账号，有兴趣的同学也可以按照说明安装 professional 版。
 
